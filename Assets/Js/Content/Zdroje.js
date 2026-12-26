@@ -786,4 +786,11 @@ const Zdroje = [
     "jazyk": ["English"],
     "rocnik": [4],
     "typ": "Webová stránka"},
+    {"nazev": " ⭐️ Farmakologie – Anki",
+    "odkaz": "https://drive.google.com/file/d/1Rg9uouPw4WRyu4pxprrCHbxIRILD55FY/view",
+    "popis": "Anki balíček farmakologie, podle učebnice od profesora Švihovce, vytvořený zapomoci AI.",
+    "predmet": "Farmakologie 💊",
+    "jazyk": ["Čeština"],
+    "rocnik": [3,4],
+    "typ": "Anki balíček"},
     ]
